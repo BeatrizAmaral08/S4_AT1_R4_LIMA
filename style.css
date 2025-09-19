@@ -1,0 +1,86 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #007BFF; 
+    color: #fff;
+}
+
+header {
+    background-color: #0056b3; 
+    color: white;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+header img {
+    max-height: 150px;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.mission {
+    background-color: #3399FF; 
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.mission img {
+    max-width: 200px;
+    border-radius: 8px;
+}
+
+.vision {
+    background-color: #1E90FF; 
+    padding: 40px 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.values {
+    background-color: #3399FF; 
+    padding: 40px 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.values img {
+    max-width: 150px;
+    border-radius: 8px;
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+footer {
+    background-color: #0056b3; 
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    border-top: 5px solid #004080;
+}
+
+@media (max-width: 768px) {
+    .mission, .values {
+        flex-direction: center;
+        align-items: center;
+    }
+
+    .mission img, .values img {
+        max-width: 90%;
+    }
+}
